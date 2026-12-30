@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>კოსმოსის საოცრებები — Splide გალერეა</title>
+
+    <!-- Splide CSS (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+    <!-- ჩვენი სტილები -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="gallery-container">
+        <h1 class="gallery-heading">კოსმოსის საოცრებები</h1>
+
+        <!-- მთავარი სლაიდერი -->
+        <section id="main-carousel" class="splide" aria-label="მთავარი გალერეა">
+            <div class="splide__track">
+                <ul class="splide__list" id="main-slides-list">
+                    <!-- სლაიდები ჩაიტვირთება slides.json-იდან -->
+                </ul>
+            </div>
+        </section>
+
+        <!-- ქვედა მინიატურების (Thumbnail) სლაიდერი -->
+        <section id="thumbnail-carousel" class="splide" aria-label="მინიატურების ნავიგაცია">
+            <div class="splide__track">
+                <ul class="splide__list" id="thumbnail-slides-list">
+                    <!-- მინიატურები ჩაიტვირთება slides.json-იდან -->
+                </ul>
+            </div>
+        </section>
+    </div>
+
+    <!-- Splide JS (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+    <!-- ჩვენი სკრიპტი -->
+    <script src="script.js"></script>
+</body>
+</html>
